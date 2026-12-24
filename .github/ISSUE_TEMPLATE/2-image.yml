@@ -1,0 +1,38 @@
+name: A tool is missing or differs
+description: The machine lacks a tool or package, or has another version than GitHub's Ubuntu runner.
+labels: [image, needs triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Leave out secrets, private code and the names of private repositories.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or package
+      placeholder: "helm 4.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: ubuntu
+    attributes:
+      label: Ubuntu version
+      description: Labels run 24.04 unless they end in `-ubuntu-2604`.
+      options:
+        - "24.04"
+        - "26.04"
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: What did you get, and what does GitHub's runner give?
+      description: Paste the command you ran and its output on each.
+    validations:
+      required: true
+  - type: input
+    id: run
+    attributes:
+      label: Run link or run ID
+      description: Optional. For a private repository give only the run ID.

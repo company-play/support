@@ -1,0 +1,82 @@
+name: A job went wrong
+description: A job failed, was slow, got stuck or never started on a Zipline runner.
+labels: [bug, needs triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Leave out secrets, private code and the names of private repositories.
+  - type: input
+    id: run
+    attributes:
+      label: Run link or run ID
+      description: For a private repository give only the run ID, the long number after `/runs/` in the run's address.
+      placeholder: "12345678901"
+    validations:
+      required: true
+  - type: input
+    id: job
+    attributes:
+      label: Job name
+      description: The job in that run that went wrong. Leave it out if the name is private.
+  - type: input
+    id: label
+    attributes:
+      label: Runner label
+      description: The `runs-on` value.
+      placeholder: zipline-4vcpu
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - The job never started or waited long
+        - The job failed or stopped, and it should not have
+        - The job was slow
+        - Cache or artifacts
+        - Docker or service containers
+        - Network or downloads
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+      description: Paste the few log lines that show it, not the whole log.
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When did it start?
+      description: A time with its time zone, or the last run that worked.
+      placeholder: "2026-12-24 14:30 UTC"
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Once so far
+        - Sometimes
+        - Every time
+    validations:
+      required: true
+  - type: dropdown
+    id: elsewhere
+    attributes:
+      label: Does the same job work on a GitHub-hosted runner?
+      options:
+        - I have not tried
+        - It works there
+        - It fails there too
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Smallest workflow that shows it
+      description: Optional. It is the fastest way to a fix.
+      render: yaml

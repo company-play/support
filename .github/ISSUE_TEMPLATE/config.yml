@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Billing, account or anything private
+    url: https://github.com/company-play/support#private-matters
+    about: Issues here are public. Use this for what should not be.
+  - name: Security problem
+    url: https://github.com/company-play/support/security/policy
+    about: Report it privately, not in an issue.
+  - name: Zipline docs
+    url: https://zipline.fast/docs
+    about: Setup, runner sizes, the machine image, caching and billing.

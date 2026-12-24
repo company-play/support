@@ -1,0 +1,26 @@
+name: Ask for something new
+description: A feature, a runner size or a change you would like.
+labels: [request, needs triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Search the open issues first, and add a thumbs up if your request is there.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: The job or problem behind the request.
+    validations:
+      required: true
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like Zipline to do?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: Optional.
