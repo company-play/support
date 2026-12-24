@@ -41,6 +41,6 @@ To report a security problem, follow [SECURITY.md](SECURITY.md). Do not open an 
 | `needs triage` | Nobody has looked at it yet |
 | `need more info` | We asked you a question |
 | `investigating` | We are looking for the cause |
-| `fixed, rolling out` | The fix is made and on its way to the runners |
+| `fix rolling out` | The fix is made and on its way to the runners |
 
 We close an issue when its fix is live. If the problem comes back, comment with a new run.
