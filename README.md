@@ -30,7 +30,7 @@ If you posted a secret, revoke it first and then delete it here. Edited text sta
 
 ## Private matters
 
-Write to **SUPPORT_EMAIL_HERE** about billing, your account, or a problem you cannot describe in public.
+Write to [support@zipline.fast](mailto:support@zipline.fast) about billing, your account, or a problem you cannot describe in public.
 
 To report a security problem, follow [SECURITY.md](SECURITY.md). Do not open an issue for it.
 
